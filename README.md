@@ -183,6 +183,55 @@ open_to: ["SWE Roles", "Backend Engineering", "Java/Spring Boot", "Full Stack", 
 
 <div align="center">
 
+### 🩺 KidneyStoneAI — Explainable AI Clinical Decision Support
+> **Healthcare AI · Microservices · Computer Vision**
+
+</div>
+
+KidneyStoneAI is an AI-assisted clinical decision-support platform for kidney stone analysis. It combines a React frontend, Spring Boot microservices, and a Python-based AI engine to support medical image analysis and structured clinical workflows.
+
+```
+🏗️  Architecture: Healthcare Microservices + AI Pipeline
+
+                 React + TypeScript
+                         |
+                  Spring Cloud Gateway
+                         |
+       ┌─────────────────┼──────────────────┐
+       ↓                 ↓                  ↓
+ Authentication       Patient             Image
+    Service           Service            Service
+                         |
+                         ↓
+                  Diagnosis Service
+                   /      |      \
+                  ↓       ↓       ↓
+                YOLO11   U-Net   Grad-CAM
+                  \       |       /
+                   ↓      ↓      ↓
+             Severity & Treatment Support
+                         |
+                         ↓
+                   Report Service
+                      (PDF)
+```
+
+| Aspect | Details |
+|--------|---------|
+| **Stack** | Java 21, Spring Boot 3.2, Spring Cloud Gateway, React 18, TypeScript, Python, FastAPI, PyTorch, YOLO11, U-Net, PostgreSQL, Docker |
+| **Type** | Healthcare AI · Explainable Computer Vision · Microservices · Clinical Decision Support |
+| **Implemented** | JWT authentication, Admin/Doctor role-based access, patient and image workflows, AI diagnosis integration, severity assessment, treatment-rule support, Grad-CAM visualizations, PDF reports |
+| **Monitoring** | Spring Boot Actuator and Prometheus integration documented; dependency analyzer is planned |
+| **Purpose** | Supports qualified healthcare professionals with image analysis and structured clinical insights; it is not a replacement for professional medical diagnosis |
+
+> 🔑 **Highlights:** Modular microservice architecture · Explainable AI visualizations · Secure clinical workflows · Integrated AI inference and PDF reporting
+
+[![GitHub Repository](https://img.shields.io/badge/Repository-KidneyStoneAI-181717?style=for-the-badge&logo=github)](https://github.com/asilzain02/KidneyStoneAI)
+
+---
+
+<div align="center">
+
 ### 🔍 Crime Prediction & Hotspot Visualization
 > **VIT · 2026**
 
@@ -248,7 +297,7 @@ open_to: ["SWE Roles", "Backend Engineering", "Java/Spring Boot", "Full Stack", 
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=asilzain02&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=00D9FF&icon_color=00D9FF&text_color=ffffff"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=asilzain02&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=00D9FF&icon_color=00D9FF&text_color=ffffff&cache_seconds=1800"/>
 <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=asilzain02&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00D9FF&text_color=ffffff"/>
 
 </div>
@@ -261,7 +310,7 @@ open_to: ["SWE Roles", "Backend Engineering", "Java/Spring Boot", "Full Stack", 
 
 <div align="center">
 
-<!-- Contribution Snake Animation -->
+<!-- Contribution Snake Animation — regenerated daily by .github/workflows/snake.yml -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/asilzain02/asilzain02/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/asilzain02/asilzain02/output/github-contribution-grid-snake.svg" />
@@ -297,24 +346,24 @@ open_to: ["SWE Roles", "Backend Engineering", "Java/Spring Boot", "Full Stack", 
 ## 🌱 Learning Journey & Roadmap
 
 ```
-2022 ──────────────────────────────────────────────────────────── 2026+
-  │                                                                  │
-  ▼                                                                  ▼
-[Foundation]    [Backend Core]    [AI Integration]    [Cloud & Scale]
-  C/C++          Spring Boot        NLP Pipelines       Docker / K8s
-  Python         REST APIs          LLM (TinyLlama)     CI/CD Pipelines
-  Java           PostgreSQL         Computer Vision     Distributed Sys
-  DSA            JWT/RBAC Auth      Edge AI (YOLO)      Cloud Platforms
-  OOP            Microservices      ML (Scikit-learn)   System Design
-  OS/Networks    Spring Security    Sentiment Analysis   Cloud-Native Apps
+2022 ─────────────────────────────────────────────────────────────────── 2026+
+  │                                                                         │
+  ▼                                                                         ▼
+[CS Foundations]  [Backend Engineering]  [Applied AI & Products]  [Systems & Platform]
+ C / C++            Java / Spring Boot     Computer Vision          Docker / Containers
+ Python             REST APIs              YOLO11 / U-Net           CI/CD & Automation
+ OOP / DSA          PostgreSQL             PyTorch / FastAPI        Linux & Cloud Native
+ OS / Networks      JWT / RBAC             Explainable AI           Observability
+                    Microservices          NLP / Local LLMs         Distributed Systems
+                    Secure API Design      Full-Stack Integration   System Design
 ```
 
-**Currently Exploring:**
-- 🐳 Advanced Docker & Kubernetes orchestration
-- ☁️ AWS / GCP fundamentals for cloud-native deployments
-- 📐 Advanced System Design patterns (CQRS, Event Sourcing)
-- 🔗 gRPC and message queues (Kafka, RabbitMQ)
-- 🧠 Agentic AI frameworks (LangChain, LlamaIndex)
+**Current Engineering Focus:**
+- 🏗️ Advanced system design, architecture trade-offs, and distributed systems.
+- 🐳 Containerization, deployment automation, and platform engineering.
+- 📈 Observability, service health, reliability, and failure analysis.
+- 🔐 Secure backend systems, API design, and role-based access control.
+- 🤖 Practical AI integration, explainable computer vision, and local inference.
 
 ---
 
